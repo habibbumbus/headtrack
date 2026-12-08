@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Headtrack</title>
+  <desc id="desc">A dark green project banner with an illustration of person tracking, showing two figures and boxes labeled ID 01 and ID 02.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0d211e"/>
+      <stop offset="1" stop-color="#102c27"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 H 0 V 32" fill="none" stroke="#294b41" stroke-width="1"/>
+    </pattern>
+    <clipPath id="screen">
+      <rect x="661" y="40" width="487" height="220" rx="16"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#background)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="23" fill="none" stroke="#375d50" stroke-width="2"/>
+  <path d="M 58 60 H 106" stroke="#7df5b1" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="55" y="144" fill="#f0fff7" font-size="84" font-weight="750" letter-spacing="-3">Headtrack</text>
+    <text x="59" y="192" fill="#b8dbc9" font-size="26">Person tracking for uploaded video</text>
+    <text x="59" y="246" fill="#7df5b1" font-size="18" font-weight="650">YOLOv8 · ByteTrack · React</text>
+  </g>
+  <g clip-path="url(#screen)">
+    <rect x="661" y="40" width="487" height="220" fill="#0a1916"/>
+    <rect x="661" y="40" width="487" height="220" fill="url(#grid)"/>
+    <path d="M 662 207 Q 806 180 960 212 T 1148 204 V 260 H 662 Z" fill="#17362e"/>
+    <g stroke="#4e7567" stroke-width="2" fill="#2b5044">
+      <circle cx="806" cy="126" r="23"/>
+      <path d="M 753 257 V 212 Q 755 165 806 162 Q 858 165 861 212 V 257 Z"/>
+      <circle cx="1003" cy="113" r="26"/>
+      <path d="M 944 257 V 205 Q 945 154 1003 151 Q 1060 154 1062 205 V 257 Z"/>
+    </g>
+    <g stroke="#7df5b1" stroke-width="2" fill="none">
+      <rect x="754" y="95" width="106" height="66" rx="3"/>
+      <rect x="941" y="79" width="124" height="71" rx="3"/>
+    </g>
+    <g fill="#7df5b1">
+      <rect x="754" y="73" width="62" height="23" rx="3"/>
+      <rect x="941" y="57" width="62" height="23" rx="3"/>
+    </g>
+    <g fill="#10271f" font-family="monospace" font-size="13" font-weight="700">
+      <text x="767" y="89">ID 01</text>
+      <text x="954" y="73">ID 02</text>
+    </g>
+    <rect x="661" y="233" width="487" height="27" fill="#0a1916"/>
+    <path d="M 690 247 H 1118" stroke="#3b5d51" stroke-width="2" stroke-linecap="round"/>
+    <path d="M 690 247 H 862" stroke="#7df5b1" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="862" cy="247" r="4" fill="#7df5b1"/>
+  </g>
+  <rect x="661" y="40" width="487" height="220" rx="16" fill="none" stroke="#496f61" stroke-width="2"/>
+</svg>
